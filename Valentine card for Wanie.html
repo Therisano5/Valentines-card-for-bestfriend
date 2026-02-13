@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine Card for My bestfriend</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    .card {
+      background-color: #fff;
+      border: 2px solid #ff4d88;
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 450px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      position: relative;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      color: #ff4d88;
+      margin-bottom: 10px;
+      
+    }
+
+    p {
+      font-size: 18px;
+      color: #333;
+      margin: 8px 0;
+    }
+    h4 {
+        color: #da707e;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 26px;
+      border-radius: 12px;
+      border: none;
+      background-color: #ff4d88;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #e63d75;
+    }
+
+    .heart {
+      font-size: 30px;
+      position: absolute;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-25px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Happy Valentine’s Day!</h1>
+    <p>Dear Wanani,</p>
+    <p>Thank you for being exactly who you are and for offering me a friendship i've always wanted and needed my whole life💖</p>
+    <h4>I LOVE YOU SO MUCH</h4>
+    <button onclick="playMusic()">Open Your Song 🎵</button>
+  </div>
+
+
+  <!-- Romantic Floating Hearts -->
+  <div class="heart" style="top:10px; left:40px;">❤️</div>
+  <div class="heart" style="top:80px; left:330px;">💗</div>
+  <div class="heart" style="top:250px; left:150px;">❤️</div>
+  <div class="heart" style="top:180px; left:60px;">💞</div>
+  <div class="heart" style="top:50px; left:200px;">💗</div>
+  
+
+<!-- Hidden YouTube Embed for autoplay -->
+  <iframe
+    id="musicFrame"
+    width="0"
+    height="0"
+    src="https://www.youtube.com/embed/jnWdznQvL_g?autoplay=1&mute=0"
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+  </iframe>
+
+</body>
+</html>  
